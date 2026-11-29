@@ -1,0 +1,9 @@
+seed: 42
+data_dir: data
+artifacts_dir: artifacts/pytorch_mnist
+batch_size: 20
+val_size: 10000
+epochs: 20
+learning_rate: 0.01
+hidden_dim: 512
+num_classes: 10

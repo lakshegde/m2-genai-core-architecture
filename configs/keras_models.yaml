@@ -1,0 +1,15 @@
+seed: 42
+data_dir: data
+artifacts_dir: artifacts/keras_apis
+
+mnist:
+  epochs: 10
+  batch_size: 32
+  hidden_dim: 512
+  dropout: 0.2
+
+diabetes:
+  test_size: 0.3
+  epochs: 5
+  batch_size: 2
+  hidden_dim: 8

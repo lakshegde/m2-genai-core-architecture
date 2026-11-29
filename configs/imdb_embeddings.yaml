@@ -1,0 +1,20 @@
+seed: 42
+data_dir: data
+artifacts_dir: artifacts/text_embeddings
+batch_size: 32
+val_split: 0.2
+max_tokens: 20000
+max_length: 600
+embedding_dim: 256
+epochs: 20
+test_words:
+  - good
+  - bad
+  - nice
+  - poor
+  - terrible
+  - terrific
+  - awesome
+  - awful
+  - best
+  - worst
